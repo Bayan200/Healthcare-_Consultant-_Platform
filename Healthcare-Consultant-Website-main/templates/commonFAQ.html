@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ session</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='commonFAQ.css') }}">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Playwrite+DE+SAS:wght@200&family=Playwrite+NZ+Guides&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+    <!-- NAVBAR -->
+  
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a href="/" class="logo">
+
+        Health<span>Care</span>
+
+    </a>
+
+
+
+    
+
+
+<div class="nav-links">
+
+    <a href="/">Home</a>
+
+    <a href="/explore-diseases">
+        Diseases
+    </a>
+
+    <!-- COMMON DISEASES DROPDOWN -->
+    <div class="dropdown">
+
+        <a href="#">
+            Common Diseases
+        </a>
+
+        <div class="dropdown-content">
+
+            <a href="/diabetes">
+                Diabetes
+            </a>
+
+            <a href="/cancer">
+                Cancer
+            </a>
+
+            <a href="/asthma">
+                Asthma
+            </a>
+
+        </div>
+
+    </div>
+
+    <a href="http://localhost/Healthcare-Consultant-Website/appointment.php">
+        Appointment
+    </a>
+
+    <a href="http://localhost/Healthcare-Consultant-Website/patient_dashboard.php">Dashboard</a>
+
+    <!-- <a href="/contact">
+        Contact
+    </a> -->
+
+</div>
+
+<div class="nav-buttons">
+
+    <!-- <a href="/symptom-checker" class="ai-btn">
+
+        AI Checker
+
+    </a> -->
+
+     <a href="http://localhost/Healthcare-Consultant-Website/index.php" class="login-btn">
+
+        Login
+
+    </a>
+
+    <a href="http://localhost/Healthcare-Consultant-Website/index.php" class="signup-btn">
+
+        Sign Up
+
+    </a>
+
+</div>
+
+</nav>
+
+    <section>
+        <div class="banner">
+            <h1>Frequently Asked Questions</h1>
+        </div>
+    </section>
+
+<section>
+        <div>
+        <h2 class="h2">General Patient & Health FAQs</h2>
+    </div>
+
+<div class="faq-item">
+  <button class="faq-question">How often do I need a checkup?</button>
+  <p class="faq-answer">Adults under 50 with no chronic conditions may need a PCP visit every 3 years; those over 50 or with chronic conditions often require annual visits.</p>
+</div>
+
+<div class="faq-item">
+  <button class="faq-question">How can I prepare for an appointment?</button>
+  <p class="faq-answer">Bring your ID, insurance card, and a list of any medications you're taking.</p>
+</div>
+
+<div class="faq-item">
+  <button class="faq-question">When should I see a doctor for a fever?</button>
+  <p class="faq-answer">Consult a doctor if your fever is high or lasts more than three days.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">How do I book or reschedule an appointment?</button>
+  <p class="faq-answer">You can book or reschedule an appointment by calling our office or using our online patient portal.</p>
+</div>
+
+<div class="faq-item">
+  <button class="faq-question">Is there free Wi-Fi?</button>
+  <p class="faq-answer">Yes, we provide free Wi-Fi for all patients and visitors.</p>
+</div>
+
+<div class="faq-item">
+  <button class="faq-question">What should I bring to my first appointment?</button>
+  <p class="faq-answer">Please bring your ID, insurance card, and a list of any medications you're taking.</p>
+</div>
+ </section>
+    
+
+<!--This is the Inpatient Care section-->
+<section>
+    <div>
+        <h2 class="h2">Inpatient Care</h2>
+    </div>
+    <div class="faq-item">
+    
+     <button class="faq-question">What are the visiting hours?</button>
+     <p class="faq-answer">Our visiting hours are from 6:00 AM to 10:00 PM, Monday through Sunday.</p>
+        <button class="faq-question">Can a family member stay overnight with the patient?</button>        
+<p class="faq-answer">Yes, one family member is allowed to stay overnight with the patient in our hospital. Please check with the nursing staff for specific arrangements.</p>
+<button class="faq-question">What items should I bring for an inpatient stay?</button>
+<p class="faq-answer">Please bring comfortable clothing, personal hygiene items, any necessary medications, and important documents like your ID and insurance card.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">Are there any restrictions on food or drink for inpatients?</button>
+  <p class="faq-answer">Yes, there may be some restrictions on food or drink for inpatients. Please check with the nursing staff for specific guidelines.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">Can I have visitors while I'm an inpatient?</button>
+  <p class="faq-answer">Yes, visitors are allowed during visiting hours. However, please check with the nursing staff for any specific restrictions or guidelines regarding visitors.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">Are you a smoke-free campus?</button>
+  <p class="faq-answer">Yes, our entire campus is smoke-free.</p>
+</div> 
+</section>
+
+
+ 
+<!-- Insurance & Billing Information -->
+ <section>
+    <div>
+        <h2 class="h2">Insurance & Billing Information</h2>
+    </div>
+    <div class="faq-item">
+  <button class="faq-question">What insurance plans do you accept?</button>
+  <p class="faq-answer">We accept most major insurance plans. Please contact our billing department for more information about your specific plan.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">How can I pay my bill?</button>
+  <p class="faq-answer">You can pay your bill online through our patient portal, by phone, or in person at our billing office.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">Do you offer financial assistance or payment plans?</button>
+  <p class="faq-answer">Yes, we offer financial assistance and payment plans for eligible patients. Please contact our billing department for more information.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">How can I get a copy of my medical records?</button>
+  <p class="faq-answer">You can request a copy of your medical records by contacting our medical records department. There may be a fee for copying and mailing records.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">What should I do if I have a billing question or dispute?</button>
+  <p class="faq-answer">If you have a billing question or dispute, please contact our billing department as soon as possible. We will work with you to resolve any issues.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">What insurance plans do you accept?</button>
+  <p class="faq-answer">We accept most major insurance plans. Please contact our billing department for more information about your specific plan.</p>  
+  </div>
+  <div class="faq-item">
+    <button class="faq-question">How can I pay my bill?</button>
+<p class="faq-answer">You can pay your bill online through our patient portal, by phone, or in person at our billing office.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">Do you offer financial assistance or payment plans?</button>
+<p class="faq-answer">Yes, we offer financial assistance and payment plans for eligible patients. Please contact our billing department for more information.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">How can I get a copy of my medical records?</button>
+<p class="faq-answer">You can request a copy of your medical records by contacting our medical records department. There may be a fee for copying and mailing records.</p>
+</div>
+<div class="faq-item">
+  <button class="faq-question">What should I do if I have a billing question or dispute?</button>
+<p class="faq-answer">If you have a billing question or dispute, please contact our billing department as soon as possible. We will work with you to resolve any issues.</p>
+</div>  
+ </section>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<footer>
+
+
+    <div class="footer-container">
+
+
+
+        <div class="footer-section">
+
+            <h3>
+
+                Healthcare Consultant
+
+            </h3>
+
+            <p>
+
+                Smart healthcare platform for
+                AI symptom analysis,
+                disease exploration,
+                prevention tips,
+                and appointment booking.
+
+            </p>
+
+        </div>
+
+
+
+
+
+        <div class="footer-section">
+
+            <h3>
+
+                Quick Links
+
+            </h3>
+
+            <a href="/">Home</a>
+
+            <a href="/explore-diseases">Explore Diseases</a>
+
+            <a href="/symptom-checker">AI Symptoms Checker</a>
+
+           <a href="http://localhost/Healthcare-Consultant-Website/appointment.php">Book Appointment</a>
+
+        </div>
+
+
+
+
+
+        <div class="footer-section">
+
+            <h3>
+
+                Resources
+
+            </h3>
+
+            <a href="/HealthTip1">Health Tips</a>
+
+            <a href="/faq">FAQs</a>
+
+            <a href="/prevention-care">Prevention & Care</a>
+            <a href="/doctors">Doctors</a>
+            <a href="/about">About Us</a>
+            <a href="http://localhost/Healthcare-Consultant-Website/patient_dashboard.php">Dashboard</a>
+
+        </div>
+
+
+
+
+
+        <div class="footer-section">
+
+            <h3>
+
+                Contact
+
+            </h3>
+
+            <p><a href="mailto:healthcare@gmail.com">healthcare@gmail.com</a></p>
+
+            <p><a href="tel:+66123456789">+66 123 456 789</a></p>
+
+            <p>Bangkok, Thailand</p>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <div class="footer-bottom">
+
+        <p>
+
+            &copy; 2026 Healthcare Consultant
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+
+<script>
+  const questions = document.querySelectorAll(".faq-question");
+
+  questions.forEach(function(question) {
+    question.addEventListener("click", function() {
+      question.classList.toggle("active");
+
+      const answer = question.nextElementSibling;
+
+      if (answer.style.display === "block") {
+        answer.style.display = "none";
+      } else {
+        answer.style.display = "block";
+      }
+    });
+  });
+</script>
+
+<!-- Floating AI Symptom Checker -->
+<a href="/symptom-checker" class="ai-symptom-widget">
+    <img src="{{ url_for('static', filename='images/symptomsbot2.png') }}"
+         alt="AI Symptom Checker">
+</a>
+
+</body>
+</html>
